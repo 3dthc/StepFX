@@ -1,0 +1,34 @@
+# Builds StepFX for MPC in GitHub Actions and attaches StepFX-<version>-mpc-armv7.zip and -mpc-aarch64.zip to a DRAFT release.
+# Actions -> Release -> Run workflow, enter the version. Install the zip on an MPC, check it, then publish the draft
+# (Actions -> Publish release). Release notes: write docs/releases/v<version>.md first.
+# mpc-vst-plugins is pinned in both places below (3dthc/mpc-vst-plugins branch stepfx-release: open-mpc main c383e29a,
+# plus per-theme list cards and slider_v noval=1).
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version, e.g. 1.0.0
+        required: true
+        type: string
+      dry_run:
+        description: Build and package only (zips as run artifacts), no draft release
+        type: boolean
+        default: false
+
+jobs:
+  vst:
+    uses: 3dthc/mpc-vst-plugins/.github/workflows/vst-release.yml@0952f033194d106ae827143a1407c58a1d3d57e9
+    permissions: { contents: write }
+    with:
+      tag: v${{ inputs.version }}
+      version: ${{ inputs.version }}
+      tools_ref: 0952f033194d106ae827143a1407c58a1d3d57e9
+      vst_dir: vst
+      build: bash vst/build.sh
+      host_test: '"$MPC_VST/tools/test_port.sh" vst/vst.json'
+      about: Step-sequenced multi-effect - 8 effect lanes (X-Loop, Loop, Reverse, Stutter, Crush, Filter, Gate, Delay) on a 32-step grid that follows the project tempo, with a per-step filter mod row, swing, random patterns and 32 presets.
+      plugin_id: stepfx
+      license: MIT
+      dry_run: ${{ inputs.dry_run }}

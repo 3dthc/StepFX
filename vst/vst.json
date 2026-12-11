@@ -1,0 +1,35 @@
+{
+  "name": "StepFX",
+  "vendor": "3DTHC",
+  "uid": "StFx",
+  "version": 1000,
+  "so": "stepfx.so",
+  "params": "params.json",
+  "effect": true,
+  "layout": "layout.conf",
+  "art": "html",
+  "targets": [
+    "armv7",
+    "aarch64"
+  ],
+  "defines": {
+    "HAS_SONG_POS": 1
+  },
+  "build": {
+    "root": "..",
+    "sources": [
+      "src/engine.cpp"
+    ],
+    "cflags": [
+      "-O2",
+      "-std=c++17",
+      "-Isrc"
+    ],
+    "libs": [
+      "-lm"
+    ]
+  },
+  "programs": {
+    "param": "preset"
+  }
+}

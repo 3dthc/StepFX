@@ -1,0 +1,2666 @@
+{
+ "name": "StepFX",
+ "params": [
+  {
+   "key": "bypass",
+   "name": "Bypass",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "rate",
+   "name": "Step rate",
+   "options": [
+    "1/32",
+    "1/16",
+    "1/8",
+    "1/4"
+   ],
+   "default": 1
+  },
+  {
+   "key": "length",
+   "name": "Loop length",
+   "min": 1,
+   "max": 32,
+   "default": 32,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "swing",
+   "name": "Swing",
+   "min": 50,
+   "max": 75,
+   "default": 50,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mix",
+   "name": "Master mix",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "level",
+   "name": "Master level",
+   "min": -24,
+   "max": 12,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "preset",
+   "name": "Preset",
+   "options": [
+    "Init",
+    "Hat Rolls 01",
+    "Glitch Fills",
+    "Dub Throws",
+    "Trap Rolls",
+    "Pitch Drops",
+    "Lo-Fi Crush",
+    "Filter Rise",
+    "Gated Pads",
+    "Reverse Builds",
+    "Beat Repeat",
+    "Stretch Loops",
+    "Echo Chops",
+    "Glitch Chaos",
+    "Breakdown",
+    "Bounce Gate",
+    "Tape Stop",
+    "Riser Roll",
+    "Sidechain Pump",
+    "Halftime Flip",
+    "Shuffle Stutter",
+    "Triplet Gate",
+    "Space Echo",
+    "Crush Drop",
+    "Reverse Swells",
+    "Machine Gun",
+    "Wobble Bass",
+    "Polymeter 3:4",
+    "Glitch Pop",
+    "Dub Siren",
+    "Drill Slides",
+    "Lo-Fi Brake"
+   ],
+   "default": 1,
+   "automatable": false
+  },
+  {
+   "key": "copy",
+   "name": "Copy steps",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "automatable": false
+  },
+  {
+   "key": "paste",
+   "name": "Paste steps",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "automatable": false
+  },
+  {
+   "key": "clear",
+   "name": "Clear steps",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "automatable": false
+  },
+  {
+   "key": "status",
+   "name": "Status",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "half",
+   "name": "Steps shown",
+   "options": [
+    "1-16",
+    "17-32"
+   ],
+   "default": 0,
+   "refresh_display": true,
+   "automatable": false
+  },
+  {
+   "key": "follow",
+   "name": "Follow",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int",
+   "automatable": false
+  },
+  {
+   "key": "lane",
+   "name": "Selected lane",
+   "options": [
+    "X-Loop",
+    "Loop",
+    "Reverse",
+    "Stutter",
+    "Crush",
+    "Filter",
+    "Gate",
+    "Delay"
+   ],
+   "default": 3,
+   "refresh_display": true,
+   "automatable": false
+  },
+  {
+   "key": "sel_0",
+   "name": "Select X-Loop",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sel_1",
+   "name": "Select Loop",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sel_2",
+   "name": "Select Reverse",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sel_3",
+   "name": "Select Stutter",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sel_4",
+   "name": "Select Crush",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sel_5",
+   "name": "Select Filter",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sel_6",
+   "name": "Select Gate",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sel_7",
+   "name": "Select Delay",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "l0_on",
+   "name": "X-Loop on",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "l0_rt",
+   "name": "X-Loop retrig",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "l1_on",
+   "name": "Loop on",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "l1_rt",
+   "name": "Loop retrig",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "l2_on",
+   "name": "Reverse on",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "l2_rt",
+   "name": "Reverse retrig",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "l3_on",
+   "name": "Stutter on",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "l3_rt",
+   "name": "Stutter retrig",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "l4_on",
+   "name": "Crush on",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "l4_rt",
+   "name": "Crush retrig",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "l5_on",
+   "name": "Filter on",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "l5_rt",
+   "name": "Filter retrig",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "l6_on",
+   "name": "Gate on",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "l6_rt",
+   "name": "Gate retrig",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "l7_on",
+   "name": "Delay on",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "l7_rt",
+   "name": "Delay retrig",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "f0_0",
+   "name": "X-Loop Offset",
+   "min": 1,
+   "max": 16,
+   "default": 4,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f0_1",
+   "name": "X-Loop Length",
+   "min": 0,
+   "max": 11,
+   "default": 7,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f0_2",
+   "name": "X-Loop Speed",
+   "min": -12,
+   "max": 12,
+   "default": 0,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f0_3",
+   "name": "X-Loop Fade",
+   "min": 0,
+   "max": 20,
+   "default": 3,
+   "dynamic_display": true
+  },
+  {
+   "key": "f0_4",
+   "name": "X-Loop Mix",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "f1_0",
+   "name": "Loop Length",
+   "min": 0,
+   "max": 11,
+   "default": 7,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f1_1",
+   "name": "Loop Speed",
+   "min": -12,
+   "max": 12,
+   "default": 0,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f1_2",
+   "name": "Loop Fade",
+   "min": 0,
+   "max": 20,
+   "default": 3,
+   "dynamic_display": true
+  },
+  {
+   "key": "f1_3",
+   "name": "Loop Mix",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "f2_0",
+   "name": "Reverse Window",
+   "min": 0,
+   "max": 11,
+   "default": 2,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f2_1",
+   "name": "Reverse Speed",
+   "min": -12,
+   "max": 12,
+   "default": 0,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f2_2",
+   "name": "Reverse Fade",
+   "min": 0,
+   "max": 20,
+   "default": 3,
+   "dynamic_display": true
+  },
+  {
+   "key": "f2_3",
+   "name": "Reverse Mix",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "f3_0",
+   "name": "Stutter Rate",
+   "min": 0,
+   "max": 11,
+   "default": 9,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f3_1",
+   "name": "Stutter Repeats",
+   "min": 1,
+   "max": 32,
+   "default": 8,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f3_2",
+   "name": "Stutter Pitch ramp",
+   "min": -12,
+   "max": 12,
+   "default": 7,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f3_3",
+   "name": "Stutter Decay",
+   "min": 0,
+   "max": 100,
+   "default": 70,
+   "dynamic_display": true
+  },
+  {
+   "key": "f3_4",
+   "name": "Stutter Fade",
+   "min": 0,
+   "max": 20,
+   "default": 4,
+   "dynamic_display": true
+  },
+  {
+   "key": "f3_5",
+   "name": "Stutter Mix",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "f4_0",
+   "name": "Crush Bits",
+   "min": 1,
+   "max": 16,
+   "default": 6,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f4_1",
+   "name": "Crush Downsample",
+   "min": 1,
+   "max": 32,
+   "default": 4,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f4_2",
+   "name": "Crush Drive",
+   "min": 0,
+   "max": 24,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "f4_3",
+   "name": "Crush Mix",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "f5_0",
+   "name": "Filter Type",
+   "options": [
+    "LP",
+    "HP",
+    "BP"
+   ],
+   "default": 0
+  },
+  {
+   "key": "f5_1",
+   "name": "Filter Cutoff",
+   "min": 0,
+   "max": 1000,
+   "default": 500,
+   "dynamic_display": true
+  },
+  {
+   "key": "f5_2",
+   "name": "Filter Resonance",
+   "min": 0,
+   "max": 100,
+   "default": 30,
+   "dynamic_display": true
+  },
+  {
+   "key": "f5_3",
+   "name": "Filter Mod depth",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "f5_4",
+   "name": "Filter Mix",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "f6_0",
+   "name": "Gate Rate",
+   "min": 0,
+   "max": 11,
+   "default": 9,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f6_1",
+   "name": "Gate Duty",
+   "min": 5,
+   "max": 95,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "f6_2",
+   "name": "Gate Smooth",
+   "min": 0,
+   "max": 20,
+   "default": 2,
+   "dynamic_display": true
+  },
+  {
+   "key": "f6_3",
+   "name": "Gate Depth",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "f7_0",
+   "name": "Delay Time",
+   "min": 0,
+   "max": 11,
+   "default": 3,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "f7_1",
+   "name": "Delay Feedback",
+   "min": 0,
+   "max": 95,
+   "default": 45,
+   "dynamic_display": true
+  },
+  {
+   "key": "f7_2",
+   "name": "Delay Tone",
+   "min": 0,
+   "max": 1000,
+   "default": 800,
+   "dynamic_display": true
+  },
+  {
+   "key": "f7_3",
+   "name": "Delay Mix",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "c0_1",
+   "name": "X-Loop step 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_2",
+   "name": "X-Loop step 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_3",
+   "name": "X-Loop step 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_4",
+   "name": "X-Loop step 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_5",
+   "name": "X-Loop step 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_6",
+   "name": "X-Loop step 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_7",
+   "name": "X-Loop step 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_8",
+   "name": "X-Loop step 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_9",
+   "name": "X-Loop step 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_10",
+   "name": "X-Loop step 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_11",
+   "name": "X-Loop step 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_12",
+   "name": "X-Loop step 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_13",
+   "name": "X-Loop step 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_14",
+   "name": "X-Loop step 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_15",
+   "name": "X-Loop step 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c0_16",
+   "name": "X-Loop step 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_1",
+   "name": "Loop step 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_2",
+   "name": "Loop step 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_3",
+   "name": "Loop step 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_4",
+   "name": "Loop step 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_5",
+   "name": "Loop step 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_6",
+   "name": "Loop step 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_7",
+   "name": "Loop step 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_8",
+   "name": "Loop step 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_9",
+   "name": "Loop step 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_10",
+   "name": "Loop step 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_11",
+   "name": "Loop step 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_12",
+   "name": "Loop step 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_13",
+   "name": "Loop step 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_14",
+   "name": "Loop step 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_15",
+   "name": "Loop step 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c1_16",
+   "name": "Loop step 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_1",
+   "name": "Reverse step 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_2",
+   "name": "Reverse step 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_3",
+   "name": "Reverse step 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_4",
+   "name": "Reverse step 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_5",
+   "name": "Reverse step 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_6",
+   "name": "Reverse step 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_7",
+   "name": "Reverse step 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_8",
+   "name": "Reverse step 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_9",
+   "name": "Reverse step 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_10",
+   "name": "Reverse step 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_11",
+   "name": "Reverse step 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_12",
+   "name": "Reverse step 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_13",
+   "name": "Reverse step 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_14",
+   "name": "Reverse step 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_15",
+   "name": "Reverse step 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c2_16",
+   "name": "Reverse step 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_1",
+   "name": "Stutter step 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_2",
+   "name": "Stutter step 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_3",
+   "name": "Stutter step 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_4",
+   "name": "Stutter step 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_5",
+   "name": "Stutter step 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_6",
+   "name": "Stutter step 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_7",
+   "name": "Stutter step 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_8",
+   "name": "Stutter step 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_9",
+   "name": "Stutter step 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_10",
+   "name": "Stutter step 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_11",
+   "name": "Stutter step 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_12",
+   "name": "Stutter step 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_13",
+   "name": "Stutter step 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_14",
+   "name": "Stutter step 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_15",
+   "name": "Stutter step 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c3_16",
+   "name": "Stutter step 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_1",
+   "name": "Crush step 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_2",
+   "name": "Crush step 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_3",
+   "name": "Crush step 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_4",
+   "name": "Crush step 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_5",
+   "name": "Crush step 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_6",
+   "name": "Crush step 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_7",
+   "name": "Crush step 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_8",
+   "name": "Crush step 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_9",
+   "name": "Crush step 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_10",
+   "name": "Crush step 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_11",
+   "name": "Crush step 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_12",
+   "name": "Crush step 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_13",
+   "name": "Crush step 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_14",
+   "name": "Crush step 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_15",
+   "name": "Crush step 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c4_16",
+   "name": "Crush step 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_1",
+   "name": "Filter step 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_2",
+   "name": "Filter step 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_3",
+   "name": "Filter step 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_4",
+   "name": "Filter step 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_5",
+   "name": "Filter step 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_6",
+   "name": "Filter step 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_7",
+   "name": "Filter step 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_8",
+   "name": "Filter step 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_9",
+   "name": "Filter step 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_10",
+   "name": "Filter step 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_11",
+   "name": "Filter step 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_12",
+   "name": "Filter step 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_13",
+   "name": "Filter step 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_14",
+   "name": "Filter step 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_15",
+   "name": "Filter step 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c5_16",
+   "name": "Filter step 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_1",
+   "name": "Gate step 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_2",
+   "name": "Gate step 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_3",
+   "name": "Gate step 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_4",
+   "name": "Gate step 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_5",
+   "name": "Gate step 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_6",
+   "name": "Gate step 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_7",
+   "name": "Gate step 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_8",
+   "name": "Gate step 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_9",
+   "name": "Gate step 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_10",
+   "name": "Gate step 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_11",
+   "name": "Gate step 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_12",
+   "name": "Gate step 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_13",
+   "name": "Gate step 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_14",
+   "name": "Gate step 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_15",
+   "name": "Gate step 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c6_16",
+   "name": "Gate step 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_1",
+   "name": "Delay step 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_2",
+   "name": "Delay step 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_3",
+   "name": "Delay step 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_4",
+   "name": "Delay step 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_5",
+   "name": "Delay step 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_6",
+   "name": "Delay step 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_7",
+   "name": "Delay step 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_8",
+   "name": "Delay step 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_9",
+   "name": "Delay step 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_10",
+   "name": "Delay step 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_11",
+   "name": "Delay step 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_12",
+   "name": "Delay step 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_13",
+   "name": "Delay step 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_14",
+   "name": "Delay step 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_15",
+   "name": "Delay step 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "c7_16",
+   "name": "Delay step 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_1",
+   "name": "Mod step 1",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_2",
+   "name": "Mod step 2",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_3",
+   "name": "Mod step 3",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_4",
+   "name": "Mod step 4",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_5",
+   "name": "Mod step 5",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_6",
+   "name": "Mod step 6",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_7",
+   "name": "Mod step 7",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_8",
+   "name": "Mod step 8",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_9",
+   "name": "Mod step 9",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_10",
+   "name": "Mod step 10",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_11",
+   "name": "Mod step 11",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_12",
+   "name": "Mod step 12",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_13",
+   "name": "Mod step 13",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_14",
+   "name": "Mod step 14",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_15",
+   "name": "Mod step 15",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "m_16",
+   "name": "Mod step 16",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_1",
+   "name": "Step number 1",
+   "min": 0,
+   "max": 65,
+   "default": 1,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_2",
+   "name": "Step number 2",
+   "min": 0,
+   "max": 65,
+   "default": 2,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_3",
+   "name": "Step number 3",
+   "min": 0,
+   "max": 65,
+   "default": 3,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_4",
+   "name": "Step number 4",
+   "min": 0,
+   "max": 65,
+   "default": 4,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_5",
+   "name": "Step number 5",
+   "min": 0,
+   "max": 65,
+   "default": 5,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_6",
+   "name": "Step number 6",
+   "min": 0,
+   "max": 65,
+   "default": 6,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_7",
+   "name": "Step number 7",
+   "min": 0,
+   "max": 65,
+   "default": 7,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_8",
+   "name": "Step number 8",
+   "min": 0,
+   "max": 65,
+   "default": 8,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_9",
+   "name": "Step number 9",
+   "min": 0,
+   "max": 65,
+   "default": 9,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_10",
+   "name": "Step number 10",
+   "min": 0,
+   "max": 65,
+   "default": 10,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_11",
+   "name": "Step number 11",
+   "min": 0,
+   "max": 65,
+   "default": 11,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_12",
+   "name": "Step number 12",
+   "min": 0,
+   "max": 65,
+   "default": 12,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_13",
+   "name": "Step number 13",
+   "min": 0,
+   "max": 65,
+   "default": 13,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_14",
+   "name": "Step number 14",
+   "min": 0,
+   "max": 65,
+   "default": 14,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_15",
+   "name": "Step number 15",
+   "min": 0,
+   "max": 65,
+   "default": 15,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "sn_16",
+   "name": "Step number 16",
+   "min": 0,
+   "max": 65,
+   "default": 16,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "length_prev",
+   "name": "Length <",
+   "momentary": true
+  },
+  {
+   "key": "length_next",
+   "name": "Length >",
+   "momentary": true
+  },
+  {
+   "key": "theme",
+   "name": "Theme",
+   "options": [
+    "Dark",
+    "Silver"
+   ],
+   "default": 0,
+   "automatable": false
+  },
+  {
+   "key": "phpos",
+   "name": "Playhead",
+   "min": 0,
+   "max": 16,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "stepno",
+   "name": "Playing step",
+   "min": 0,
+   "max": 32,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "lanetheme",
+   "name": "Lane view",
+   "options": [
+    "0D",
+    "0S",
+    "1D",
+    "1S",
+    "2D",
+    "2S",
+    "3D",
+    "3S",
+    "4D",
+    "4S",
+    "5D",
+    "5S",
+    "6D",
+    "6S",
+    "7D",
+    "7S"
+   ],
+   "default": 6,
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn4_1",
+   "name": "Knob name 1/4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn4_2",
+   "name": "Knob name 2/4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn4_3",
+   "name": "Knob name 3/4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn4_4",
+   "name": "Knob name 4/4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn5_1",
+   "name": "Knob name 1/5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn5_2",
+   "name": "Knob name 2/5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn5_3",
+   "name": "Knob name 3/5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn5_4",
+   "name": "Knob name 4/5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn5_5",
+   "name": "Knob name 5/5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn6_1",
+   "name": "Knob name 1/6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn6_2",
+   "name": "Knob name 2/6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn6_3",
+   "name": "Knob name 3/6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn6_4",
+   "name": "Knob name 4/6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn6_5",
+   "name": "Knob name 5/6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "kn6_6",
+   "name": "Knob name 6/6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "half_a",
+   "name": "Show steps 1-16",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "half_b",
+   "name": "Show steps 17-32",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "automatable": false
+  },
+  {
+   "key": "random",
+   "name": "Random pattern",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "automatable": false
+  },
+  {
+   "key": "bpm",
+   "name": "Tempo",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "display": "string",
+   "live": true,
+   "automatable": false
+  }
+ ]
+}
