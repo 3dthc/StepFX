@@ -1,0 +1,10 @@
+plugin /tmp/stepfx.so: effect, 259 params, open 15.2 ms; block 128 @ 44100 Hz = 2902 us budget
+  6 one-shot trigger(s) excluded from the sweep, fired in their own stage
+stage               mean%     p99%     max%  threads%    peak
+idle                  4.0      6.0      7.5       0.0    0.56
+audio in              4.1      5.9      6.8       0.0    0.53
+q-link sweep          5.8     12.6     18.1       0.0    1.00
+release tail          3.8      5.2      6.2      -0.0    0.25
+trigger fire          3.7      5.3      9.9       0.0    0.25
+worst p99 12.6%, worst block 18.1%, background threads up to 0.0% of a core, trigger max 9.9% of a block -> PASS
+{"plugin":"/tmp/stepfx.so","instrument":0,"open_ms":15.2,"p99_pct":12.6,"max_pct":18.1,"threads_pct":0.0,"verdict":"PASS","triggers":6,"trigger_max_pct":9.9}
