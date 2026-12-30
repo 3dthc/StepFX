@@ -1,6 +1,8 @@
 {
   "name": "StepFX",
   "vendor": "3DTHC",
+  "au_vendor": "3dthc",
+  "au_manufacturer": "3DTH",
   "uid": "StFx",
   "version": 1000,
   "so": "stepfx.so",
